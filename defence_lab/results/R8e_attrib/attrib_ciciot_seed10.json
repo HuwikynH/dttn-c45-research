@@ -1,0 +1,47 @@
+[
+ {
+  "dataset": "ciciot",
+  "seed": 10,
+  "model": "sage (XG-RAID backbone)",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.7002976190476191,
+  "top5_changed_frac": 0.825,
+  "spearman_mean": 0.9934809735997645
+ },
+ {
+  "dataset": "ciciot",
+  "seed": 10,
+  "model": "mlp",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.8573809523809524,
+  "top5_changed_frac": 0.41,
+  "spearman_mean": 0.9968054012171685
+ },
+ {
+  "dataset": "ciciot",
+  "seed": 10,
+  "model": "gat",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.8316666666666666,
+  "top5_changed_frac": 0.48,
+  "spearman_mean": 0.995819516390222
+ },
+ {
+  "dataset": "ciciot",
+  "seed": 10,
+  "model": "dgsa",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.7352380952380954,
+  "top5_changed_frac": 0.68,
+  "spearman_mean": 0.9935006703435301
+ },
+ {
+  "dataset": "ciciot",
+  "seed": 10,
+  "model": "ia-dgsa",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.8389285714285714,
+  "top5_changed_frac": 0.435,
+  "spearman_mean": 0.9967113399594073
+ }
+]

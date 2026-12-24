@@ -1,0 +1,10 @@
+{
+  "data_seed": 6,
+  "init_seeds": [
+    6,
+    101,
+    102
+  ],
+  "reuse_init_6": true,
+  "interpretation": "Within IA only; three dependent pairs, descriptive, no baseline superiority claim"
+}

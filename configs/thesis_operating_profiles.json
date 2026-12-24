@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "bundle_sha256": "6f848ede77fad78c1273d5049b1f7e8688cd8c3b342c0d5226bd980e7ee356d5",
+  "selection_cohort": "val only",
+  "scope": "one training data/init seed, three attack seeds, original test and three disjoint replay JSON windows",
+  "modes": {
+    "recall_5": {
+      "fpr_cap": 0.05,
+      "candidates": {
+        "gat/none": {
+          "threshold": 0.65,
+          "validation_min_recall": 0.24,
+          "validation_mean_recall": 0.6993846153846154,
+          "validation_max_fpr": 0.04660452729693742,
+          "validation_mean_fpr": 0.009423332991908225,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat/q99": {
+          "threshold": 0.13,
+          "validation_min_recall": 0.4106666666666667,
+          "validation_mean_recall": 0.7789743589743592,
+          "validation_max_fpr": 0.041278295605858856,
+          "validation_mean_fpr": 0.036976339239987714,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa/none": {
+          "threshold": 0.15,
+          "validation_min_recall": 0.48933333333333334,
+          "validation_mean_recall": 0.8547692307692307,
+          "validation_max_fpr": 0.0492676431424767,
+          "validation_mean_fpr": 0.04926764314247668,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa/q99": {
+          "threshold": 0.15,
+          "validation_min_recall": 0.488,
+          "validation_mean_recall": 0.8534358974358974,
+          "validation_max_fpr": 0.047936085219707054,
+          "validation_mean_fpr": 0.047936085219707054,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia/none": {
+          "threshold": 0.15,
+          "validation_min_recall": 0.368,
+          "validation_mean_recall": 0.8254358974358976,
+          "validation_max_fpr": 0.047936085219707054,
+          "validation_mean_fpr": 0.04086858547577588,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia/q99": {
+          "threshold": 0.15,
+          "validation_min_recall": 0.368,
+          "validation_mean_recall": 0.8254358974358976,
+          "validation_max_fpr": 0.047936085219707054,
+          "validation_mean_fpr": 0.04086858547577588,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat-at/none": {
+          "threshold": 0.88,
+          "validation_min_recall": 0.936,
+          "validation_mean_recall": 0.940923076923077,
+          "validation_max_fpr": 0.045272969374167776,
+          "validation_mean_fpr": 0.009833043121991191,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat-at/q99": {
+          "threshold": 0.12,
+          "validation_min_recall": 0.944,
+          "validation_mean_recall": 0.961025641025641,
+          "validation_max_fpr": 0.041278295605858856,
+          "validation_mean_fpr": 0.03933217248796477,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa-at/none": {
+          "threshold": 0.17,
+          "validation_min_recall": 0.936,
+          "validation_mean_recall": 0.9516923076923075,
+          "validation_max_fpr": 0.045272969374167776,
+          "validation_mean_fpr": 0.044965686776605555,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa-at/q99": {
+          "threshold": 0.17,
+          "validation_min_recall": 0.936,
+          "validation_mean_recall": 0.9513846153846153,
+          "validation_max_fpr": 0.043941411451398134,
+          "validation_mean_fpr": 0.04394141145139814,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia-at/none": {
+          "threshold": 0.19,
+          "validation_min_recall": 0.9466666666666667,
+          "validation_mean_recall": 0.9579487179487182,
+          "validation_max_fpr": 0.0492676431424767,
+          "validation_mean_fpr": 0.04742394755710334,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia-at/q99": {
+          "threshold": 0.19,
+          "validation_min_recall": 0.9466666666666667,
+          "validation_mean_recall": 0.9579487179487182,
+          "validation_max_fpr": 0.0492676431424767,
+          "validation_mean_fpr": 0.04742394755710334,
+          "fpr_cap": 0.05,
+          "reference_recall_99_met": false,
+          "feasible": true
+        }
+      },
+      "recommended_pair": "ia-at/q99"
+    },
+    "recall_10": {
+      "fpr_cap": 0.1,
+      "candidates": {
+        "gat/none": {
+          "threshold": 0.55,
+          "validation_min_recall": 0.24133333333333334,
+          "validation_mean_recall": 0.7083076923076924,
+          "validation_max_fpr": 0.09720372836218376,
+          "validation_mean_fpr": 0.020895216634231276,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat/q99": {
+          "threshold": 0.11,
+          "validation_min_recall": 0.43066666666666664,
+          "validation_mean_recall": 0.7926153846153845,
+          "validation_max_fpr": 0.085219707057257,
+          "validation_mean_fpr": 0.07886920004097099,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa/none": {
+          "threshold": 0.12,
+          "validation_min_recall": 0.512,
+          "validation_mean_recall": 0.8649230769230769,
+          "validation_max_fpr": 0.08788282290279627,
+          "validation_mean_fpr": 0.0869609751101096,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa/q99": {
+          "threshold": 0.12,
+          "validation_min_recall": 0.5106666666666667,
+          "validation_mean_recall": 0.8632820512820513,
+          "validation_max_fpr": 0.085219707057257,
+          "validation_mean_fpr": 0.08460514186213255,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia/none": {
+          "threshold": 0.11,
+          "validation_min_recall": 0.3893333333333333,
+          "validation_mean_recall": 0.8365128205128204,
+          "validation_max_fpr": 0.085219707057257,
+          "validation_mean_fpr": 0.07723035952063914,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia/q99": {
+          "threshold": 0.11,
+          "validation_min_recall": 0.3893333333333333,
+          "validation_mean_recall": 0.8365128205128204,
+          "validation_max_fpr": 0.08388814913448735,
+          "validation_mean_fpr": 0.07620608419543173,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat-at/none": {
+          "threshold": 0.81,
+          "validation_min_recall": 0.936,
+          "validation_mean_recall": 0.9446153846153845,
+          "validation_max_fpr": 0.09720372836218376,
+          "validation_mean_fpr": 0.02140735429683499,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "gat-at/q99": {
+          "threshold": 0.09,
+          "validation_min_recall": 0.9466666666666667,
+          "validation_mean_recall": 0.9649230769230771,
+          "validation_max_fpr": 0.09454061251664447,
+          "validation_mean_fpr": 0.09146778654102222,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa-at/none": {
+          "threshold": 0.13,
+          "validation_min_recall": 0.9373333333333334,
+          "validation_mean_recall": 0.959076923076923,
+          "validation_max_fpr": 0.09986684420772303,
+          "validation_mean_fpr": 0.09894499641503633,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "dgsa-at/q99": {
+          "threshold": 0.13,
+          "validation_min_recall": 0.9373333333333334,
+          "validation_mean_recall": 0.9574358974358973,
+          "validation_max_fpr": 0.09986684420772303,
+          "validation_mean_fpr": 0.09925227901259856,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia-at/none": {
+          "threshold": 0.16,
+          "validation_min_recall": 0.9493333333333334,
+          "validation_mean_recall": 0.9626666666666667,
+          "validation_max_fpr": 0.08255659121171771,
+          "validation_mean_fpr": 0.08071289562634434,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        },
+        "ia-at/q99": {
+          "threshold": 0.16,
+          "validation_min_recall": 0.9493333333333334,
+          "validation_mean_recall": 0.9636923076923077,
+          "validation_max_fpr": 0.08255659121171771,
+          "validation_mean_fpr": 0.08071289562634434,
+          "fpr_cap": 0.1,
+          "reference_recall_99_met": false,
+          "feasible": true
+        }
+      },
+      "recommended_pair": "ia-at/q99"
+    },
+    "recall_all": {
+      "fpr_cap": 1.0,
+      "candidates": {
+        "gat/none": {
+          "threshold": 9.999999999999999e-06,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "gat/q99": {
+          "threshold": 1.7782794100389227e-06,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "dgsa/none": {
+          "threshold": 5.62341325190349e-07,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "dgsa/q99": {
+          "threshold": 5.62341325190349e-07,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "ia/none": {
+          "threshold": 5.623413251903491e-06,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "ia/q99": {
+          "threshold": 5.623413251903491e-06,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "gat-at/none": {
+          "threshold": 0.005623413251903491,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "gat-at/q99": {
+          "threshold": 0.001,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "dgsa-at/none": {
+          "threshold": 0.0031622776601683794,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "dgsa-at/q99": {
+          "threshold": 0.0031622776601683794,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "ia-at/none": {
+          "threshold": 0.005623413251903491,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        },
+        "ia-at/q99": {
+          "threshold": 0.005623413251903491,
+          "validation_min_recall": 1.0,
+          "validation_mean_recall": 1.0,
+          "validation_max_fpr": 1.0,
+          "validation_mean_fpr": 1.0,
+          "fpr_cap": 1.0,
+          "reference_recall_99_met": true,
+          "feasible": true
+        }
+      },
+      "recommended_pair": "ia/q99"
+    }
+  },
+  "source_study": "artifacts/thesis_demo/recall_policy_20261116"
+}

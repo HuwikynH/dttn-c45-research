@@ -1,0 +1,32 @@
+{
+  "gat": {
+    "defense": "q80",
+    "threshold": 0.3,
+    "validation_mean_macro_f1": 0.834154670571807
+  },
+  "dgsa": {
+    "defense": "q99",
+    "threshold": 0.3,
+    "validation_mean_macro_f1": 0.8868978287214877
+  },
+  "ia": {
+    "defense": "q80",
+    "threshold": 0.3,
+    "validation_mean_macro_f1": 0.8761078526698456
+  },
+  "gat-at": {
+    "defense": "q95",
+    "threshold": 0.3,
+    "validation_mean_macro_f1": 0.9744971643229461
+  },
+  "dgsa-at": {
+    "defense": "q95",
+    "threshold": 0.3,
+    "validation_mean_macro_f1": 0.9708250943762057
+  },
+  "ia-at": {
+    "defense": "q90",
+    "threshold": 0.9,
+    "validation_mean_macro_f1": 0.9674858584924676
+  }
+}

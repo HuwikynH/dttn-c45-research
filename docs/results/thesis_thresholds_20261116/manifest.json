@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "rows": 960,
+  "states": 240,
+  "bundle_sha256": "6f848ede77fad78c1273d5049b1f7e8688cd8c3b342c0d5226bd980e7ee356d5",
+  "files": {
+    "design.json": "4a291cf9f67e5b0d0f575b67db985370c6eae0e2921542c01b0806b1edf87d44",
+    "train_quantiles.json": "e9cc700b4b7b04834cdf3ee7356e08c040259b7d601c832b2e18ac9581ffa39f",
+    "validation_selection.json": "6c5a7eff6cba3306e05d8d1a765163c2f742ad6e28a0a5a57efe619dc4bedd02",
+    "locked_test.csv": "ebb904b1e33addda606f7345dd5d923aff9df871a675a5887e916147741c0ddf",
+    "sweep.csv": "2ce61bad93b82b399fd9f47b9e410a6aaca93ebd15880b4f1efe0cda0ded0b17"
+  },
+  "script_sha256": "2b7e09533868f67c4de5e2af22a8dd09cd8b7f58d600f51e99a754d067e2c9d9"
+}

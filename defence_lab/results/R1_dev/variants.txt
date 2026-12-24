@@ -1,0 +1,11 @@
+gat=model:gat
+dgsa=model:dgsa-gat
+gat-inv=model:gat,graph:inv
+dgsa-inv=model:dgsa-gat,graph:inv
+mlp=model:mlp
+sage=model:sage
+sage-inv=model:sage,graph:inv
+gat-at=model:gat,at:0.25
+dgsa-at=model:dgsa-gat,at:0.25
+dgsa-at-inv=model:dgsa-gat,graph:inv,at:0.25
+dgsa-at-ecat10=model:dgsa-gat,at:0.25,expl:10

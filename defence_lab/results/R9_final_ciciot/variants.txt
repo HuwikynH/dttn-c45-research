@@ -1,0 +1,11 @@
+gat=model:gat
+sage=model:sage
+mlp=model:mlp
+gnnguard=model:gnnguard,thr:0.1
+lipgat=model:lipgat
+dgsa=model:dgsa-gat
+ia-dgsa-nz=model:dgsa-gat,graph:inv,att:inv,tau:nz
+gat-jac=model:gat,purify:0.01
+gat-at=model:gat,at:0.25
+gat-at-expl=model:gat,at:0.25,expl:1
+ia-dgsa-nz-at=model:dgsa-gat,graph:inv,att:inv,tau:nz,at:0.25

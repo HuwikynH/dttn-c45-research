@@ -1,0 +1,9 @@
+# Direct dependency versions from the verified CPU thesis environment.
+# torch is installed from the official CPU wheel index by Dockerfile.thesis.
+# Transitive dependencies are recorded by pip freeze in the built image.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+PyYAML==6.0.3
+torch-geometric==2.8.0.post1

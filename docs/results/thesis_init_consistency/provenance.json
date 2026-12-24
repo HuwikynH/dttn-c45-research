@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "analysis": "descriptive_fixed_split_init_consistency_pilot_gat",
+  "script_sha256": "4bbf61bd5170b3ac29e7195602b5db81816274c8d1b4d39d41a942b5450d92e7",
+  "seeds": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "data_seed": 9,
+  "n_models": 10,
+  "n_pairs": 45,
+  "n_test": 500,
+  "identity": "All saved test arrays, preprocessing, feature order and attention edge order match exactly",
+  "source": "artifacts/init_sweep_data9_20261014_1041/baseline",
+  "sources": {
+    "7": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init7",
+      "files": {
+        "metrics.json": "a9b071dc3d56b3bb27df5016335eaf69de1a7c8d48393ec88949b327258706c0",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "bd05deba710f0b199572e16ea84601a0af2d3f6055fcb9dc8bb94a2aaef095c1",
+        "model.pt": "5f4cc78ed3d3c417cfc40fa2a70d0959e9774ec84f07bbba8cda9f54e4530ca6"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "8": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init8",
+      "files": {
+        "metrics.json": "944941857ba08622c0be77ef0e3dbdcf8feaa6403c9754deacd6465a0d4a79e5",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "d0b0e3811d0d6940eab6830638aee804628530568f27a14ac04b74d6f2888646",
+        "model.pt": "93ec132306255b575424f38145999ddcb0eedff7167d0d8f947c8c556058073e"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "9": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/seed_9",
+      "files": {
+        "metrics.json": "e33df97e4395f3cfcb5eb360596a8fb14346d920c80cc37d627703c84fe0aaf7",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "c0c2c4f70678fd9f17c303587a0baf821acacc441ef7831e46f50bb58fca99bb",
+        "model.pt": "37d9d793affa2fbcc15447e03e117587fb982fbd1f82eafa98f878335fda50de"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "10": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init10",
+      "files": {
+        "metrics.json": "48921098fe678891fbb1c360c21ad3377535f8ca7685a5434277ff35a9209c50",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "a1f19996beddb230d8f2b748f70e2ea3abea7895a770b305fb39c84630942464",
+        "model.pt": "e67263e6e2522e45b2cd5ea8a4419f22be8bae3788adf9b22f2118104a03e81a"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "11": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init11",
+      "files": {
+        "metrics.json": "30e396353f8c60465d14770eeee7e9ea9b403c267cc524f6d6bcbeeadc601182",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "21ec6b7da5d30d7565cc81029443ba5df9be06fb7b6fa604b7d0214e159b6fa9",
+        "model.pt": "46e347e2f41cee55b4fa89954e6e0a1730d44edde221487a43e49bc4e5dbfce5"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "12": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init12",
+      "files": {
+        "metrics.json": "f9de23f7d8ba638545c2d38bb674f4690ec747b41db40043a38505dd9c6a8e61",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "637306b370312ba88e377916472f878729bf2d62bc6c9ed5b1d247a3d507ab7b",
+        "model.pt": "a7184010dc537efe53d08e321a118a6633bf13600d584d699ba2c9b3dc424d2c"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "13": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init13",
+      "files": {
+        "metrics.json": "44f504022304235e166dc90206bcd6c4543651af2655399d2ece8309fc426ee0",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "aeb3f53c0177ef5d33f4691c1ffc50096ef288ca764311e77d747976fec392c3",
+        "model.pt": "bf5627beae4cb94d063152643840dd56d5ae86c3f40e5e83b29fd03a42e5bff5"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "14": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init14",
+      "files": {
+        "metrics.json": "267a229b31df8fa5f46f8bfc6765ee1877f29bc29a0a3158859589321f17bdd9",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "76f0c06afe5b14142e96f585655cfd5ccc41a699fb22ece9c6fb3853e05d8a1c",
+        "model.pt": "b5bffa1084fc0b8e01e4ee97e22f84b755e2732033fd95edb5027138ac0c5c39"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "15": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init15",
+      "files": {
+        "metrics.json": "a13e6ada77e89ffe0f6396692210c49111cf76e1e0e8a9206bc56cb270de8585",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "6dc970328ea7a83a0a17dedc6b6fb1ece1106d2df4bf3aef2e4c3e0184d1d950",
+        "model.pt": "9b5b9b89025a54bab738a5c2dd458d3dbcbe78e37c38487501fc445e9f6b4b1f"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    },
+    "16": {
+      "directory": "artifacts/init_sweep_data9_20261014_1041/baseline/data9_init16",
+      "files": {
+        "metrics.json": "08c672f19950fb782b504a76ed4c9ac672f11449c745596a0ce59aa3cdca7ff4",
+        "pilot_split.npz": "adc7ad969fa9a33fb3661cb1901dde69bb8199c764c2dddcc41840dbef238507",
+        "attention_test.pt": "94b4e2cc73b5903309eb93869087c8adb0c4ee34165e1571fb5d0fe2420f99eb",
+        "model.pt": "e319966054dc46432bc92ad028da74c0d29a0113be3b7e35ae2d2ac43a3e29b5"
+      },
+      "split_arrays": {
+        "x_test": "c99b3b75b594cf93fa0183d505fff31c53f60216cc79c990ef7e8fbb8fbd45f3",
+        "y_test": "47552550f17e9c75f164ce691eaf4d708849a5d9afde71cbac95977ee48dcdb8",
+        "edge_index_test": "50ac299f19e525a4b212ccbeba5a045f9c198a1fc178bf6e6cafd916db81274c",
+        "raw_label_test": "dc579b36b1d746b69f36dcb751fbff2e6138056c963ea6940ea60f8620871525"
+      },
+      "prediction_error": null
+    }
+  },
+  "run_config_sha256": "5e1a6e7c16b06d96b9e82305a9af63a0366dcbb624e16d46666a0aa87fd76c64",
+  "outputs": {
+    "per_pair.csv": "892494a66fc6bdea05a16e225afccec8e3eb3dfc4bc51a48fab0bedcae354c10",
+    "per_seed.csv": "5f61f4fe032fa2a59d3725efbaaa7d349c7f6c6d51369e77b55af1b2fe1bfc99",
+    "summary.csv": "489393d5f02377b2d7c4378bfe13c7948840e09018eb1fbe013b8e0ff1528808"
+  },
+  "interpretation": "Pairs share models and flows; pair SD is descriptive. Does not establish DGSA/IA consistency."
+}

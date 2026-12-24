@@ -1,0 +1,8 @@
+dgsa=model:dgsa-gat
+dgsa-inv=model:dgsa-gat,graph:inv
+ia-dgsa=model:dgsa-gat,graph:inv,att:inv
+ia-dgsa-mlpkey=model:dgsa-gat,graph:inv,att:inv,key:mlp
+dgsa-at01=model:dgsa-gat,at:0.1
+ia-dgsa-at01=model:dgsa-gat,graph:inv,att:inv,at:0.1
+ia-dgsa-mlpkey-at01=model:dgsa-gat,graph:inv,att:inv,key:mlp,at:0.1
+mlp=model:mlp

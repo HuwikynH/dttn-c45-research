@@ -1,0 +1,27 @@
+# Offline replay demo. New model fits, separate from archived research results.
+# CPU runtime; data paths are relative to the repository root and can be volume-mounted.
+dataset:
+  path: data/processed/ciciot2023_pool_50k.csv
+  label_column: Label
+  max_per_class: 5000
+  chunk_size: 50000
+  benign_tokens: [benign, normal]
+  scaler: minmax
+  dedup: true
+  test_size: 0.15
+  val_size: 0.1765
+graph:
+  neighbors: 10  # Historical API: 11 nearest other flows, before symmetrisation.
+  metric: euclidean
+  symmetric: true
+  backend: torch
+model:
+  hidden_channels: 64
+  heads: 2
+  dropout: 0.2
+training:
+  epochs: 300
+  patience: 20
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  seeds: [6]

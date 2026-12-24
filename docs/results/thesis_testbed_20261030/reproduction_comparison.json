@@ -1,0 +1,81 @@
+{
+  "n_comparisons": 36,
+  "excluded_fields": [
+    "elapsed_seconds"
+  ],
+  "all_other_csv_values_identical": false,
+  "differences": {
+    "n_attacked_edge_pairs": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "11656",
+        "container": "11655",
+        "gap": 1.0
+      }
+    ],
+    "edge_pairs_changed_fraction": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "0.8129210571774054",
+        "container": "0.8117982380376576",
+        "gap": 0.001122819139747766
+      }
+    ],
+    "mean_js": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "0.4763789631050668",
+        "container": "0.4766880557402839",
+        "gap": 0.00030909263521711194
+      }
+    ],
+    "mean_top3_jaccard": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "0.5216666666666666",
+        "container": "0.5223333333333333",
+        "gap": 0.0006666666666667043
+      }
+    ],
+    "n_top3_changed": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "791",
+        "container": "792",
+        "gap": 1.0
+      }
+    ],
+    "n_rank3_ties_either_state": [
+      {
+        "comparison": [
+          "dgsa",
+          "explain_m",
+          "none"
+        ],
+        "cpu": "714",
+        "container": "715",
+        "gap": 1.0
+      }
+    ]
+  }
+}

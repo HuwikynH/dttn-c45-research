@@ -1,0 +1,27 @@
+dataset:
+  path: data/raw/Merged01.csv
+  label_column: Label
+  max_per_class: 1000
+  chunk_size: 50000
+  benign_tokens: [benign, normal]
+graph:
+  neighbors: 8
+  metric: cosine
+  symmetric: true
+model:
+  hidden_channels: 32
+  heads: 2
+  dropout: 0.3
+training:
+  # Each seed controls sampling, split and model init; seed 7 reproduces the first pilot.
+  seeds: [7, 8, 9, 10, 11]
+  # Raised from the 30-epoch pilot: best epoch was 30/30 with validation loss still falling.
+  epochs: 200
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  patience: 15
+attack:
+  budgets: [0.01, 0.03]
+  seeds: [11, 12, 13]
+  global_top_k: 10
+  node_top_k: 3

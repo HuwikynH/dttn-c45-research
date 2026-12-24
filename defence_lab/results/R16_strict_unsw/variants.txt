@@ -1,0 +1,3 @@
+ia-nz-skip=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1
+ia-nz-skip-at=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1,at:0.1
+knnz=model:mlp-knnz,graph:inv

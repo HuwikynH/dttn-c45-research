@@ -1,0 +1,10 @@
+gnnguard01=model:gnnguard,thr:0.1
+gnnguard03=model:gnnguard,thr:0.3
+gnnguard05=model:gnnguard,thr:0.5
+gat-jac01=model:gat,purify:0.01
+gat-jac05=model:gat,purify:0.05
+gat-jac10=model:gat,purify:0.1
+ia-dgsa=model:dgsa-gat,graph:inv,att:inv
+gat-at-expl1=model:gat,at:0.25,expl:1
+gat-at-expl10=model:gat,at:0.25,expl:10
+gat-at-expl100=model:gat,at:0.25,expl:100

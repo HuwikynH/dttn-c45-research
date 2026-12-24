@@ -1,0 +1,7 @@
+gat=model:gat
+dgsa=model:dgsa-gat
+dgsa-inv=model:dgsa-gat,graph:inv
+ia-gat=model:gat,graph:inv,att:inv
+ia-dgsa=model:dgsa-gat,graph:inv,att:inv
+dgsa-at=model:dgsa-gat,at:0.25
+ia-dgsa-at=model:dgsa-gat,graph:inv,att:inv,at:0.25

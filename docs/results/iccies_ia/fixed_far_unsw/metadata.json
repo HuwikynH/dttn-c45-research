@@ -1,0 +1,19 @@
+{
+  "config": "configs/paper_unsw_v2.yaml",
+  "seeds": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "target_validation_fpr": 0.05,
+  "threshold_calibration": "validation benign scores only; threshold locked before test evaluation",
+  "attack": "L_inf PGD on unsw_cons editable fields, epsilon=0.1, steps=50",
+  "variants": [
+    "gat-at=model:gat,at:0.1",
+    "gat-at-expl=model:gat,at:0.1,expl:100",
+    "ia-nz-skip-at=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1,at:0.1"
+  ],
+  "note": "Exploratory follow-up; not pre-registered and not used for model selection."
+}

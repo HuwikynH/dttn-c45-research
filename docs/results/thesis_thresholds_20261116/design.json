@@ -1,0 +1,58 @@
+{
+  "bundle_sha256": "6f848ede77fad78c1273d5049b1f7e8688cd8c3b342c0d5226bd980e7ee356d5",
+  "models": [
+    "gat",
+    "dgsa",
+    "ia",
+    "gat-at",
+    "dgsa-at",
+    "ia-at"
+  ],
+  "filters": [
+    "none",
+    "q80",
+    "q90",
+    "q95",
+    "q99"
+  ],
+  "classification_thresholds": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "scenarios": [
+    "clean",
+    "edge_cross",
+    "linf_m",
+    "explain_m"
+  ],
+  "attack_seed": 11,
+  "epsilon": 0.25,
+  "steps": 5,
+  "edge_budget": 0.05,
+  "selection": "maximize validation mean macro-F1 equally over four scenarios; tie: lower clean FPR, closer to .5, lexical filter",
+  "protocol": "fixed unprotected-model interventions; no re-optimization after filter/cutoff change",
+  "scope": "one original data split/init; one attack seed; no claim of statistical optimality",
+  "split_identity": {
+    "train": {
+      "x": "41039d9481772c64ef7882c5984ca77e8efb9fca56fc27995babd9c27e80ad14",
+      "y": "09394f51a598cd65fbad832104fb4a90ce0161e1eb3b855bf2dfe76339d48ff2",
+      "edges_all": "61b882f1b4cf166c505199ba3f102bec0687757faa9b29b0c94fdecc1f079d35",
+      "edges_inv": "9f033afa4810c542ae14e16764532452d5f1caf36df601b75009f1e5c3076aad"
+    },
+    "val": {
+      "x": "a5c32bb6179b8f49aecb83b10e0041e33445a4ad04054d81287eebbf4a3d38a2",
+      "y": "7612d88bbf67d3cea83b0df77a7ee153028effa9d75fb2d11515cae27b7a652c",
+      "edges_all": "3c4e579927a993d7045f85a4a804d33c690d184fbd0f09213328432efc025fab",
+      "edges_inv": "39333300c3fe29e99d06fa0e44e5d0de53c9bf32c7edceef9e755d0d9951641c"
+    },
+    "test": {
+      "x": "c4de3a74fdde720f8a422601caf04befeff74c13e08915792aaba1c0993395a6",
+      "y": "ed9986e9a0e46a4a02c2d9bd3baae1f5044f4bb54a695599671178bb83033773",
+      "edges_all": "36e4221a44dbb010849467e737853ac7c704bdcdf37b15334ea3c7c71b75b0a5",
+      "edges_inv": "7375ecdd82285d68b8fb1f7f4cc1465a2508584abbc063c79991f92f6ffcbab7"
+    },
+    "preprocessor": "72ab24284c87ec90f36d88659b88726f24db481ccdf05748670a8d15a1c20dbf"
+  }
+}

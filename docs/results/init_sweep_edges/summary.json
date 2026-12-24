@@ -1,0 +1,175 @@
+{
+  "seeds": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "per_seed": {
+    "data9_init7": {
+      "data_seed": 9,
+      "init_seed": 7,
+      "accuracy": 0.986,
+      "macro_f1": 0.9859994959818554,
+      "attack_precision": 0.9919028340080972,
+      "attack_recall": 0.98,
+      "best_epoch": 82,
+      "best_val_loss": 0.07657594978809357
+    },
+    "data9_init8": {
+      "data_seed": 9,
+      "init_seed": 8,
+      "accuracy": 0.988,
+      "macro_f1": 0.9879992319508448,
+      "attack_precision": 0.9959349593495935,
+      "attack_recall": 0.98,
+      "best_epoch": 175,
+      "best_val_loss": 0.04779975488781929
+    },
+    "seed_9": {
+      "data_seed": 9,
+      "init_seed": 9,
+      "accuracy": 0.98,
+      "macro_f1": 0.9799948786889443,
+      "attack_precision": 0.9958677685950413,
+      "attack_recall": 0.964,
+      "best_epoch": 22,
+      "best_val_loss": 0.10080311447381973
+    },
+    "data9_init10": {
+      "data_seed": 9,
+      "init_seed": 10,
+      "accuracy": 0.98,
+      "macro_f1": 0.9799996799948799,
+      "attack_precision": 0.9761904761904762,
+      "attack_recall": 0.984,
+      "best_epoch": 119,
+      "best_val_loss": 0.07103762030601501
+    },
+    "data9_init11": {
+      "data_seed": 9,
+      "init_seed": 11,
+      "accuracy": 0.99,
+      "macro_f1": 0.9899989998999901,
+      "attack_precision": 1.0,
+      "attack_recall": 0.98,
+      "best_epoch": 196,
+      "best_val_loss": 0.054665617644786835
+    },
+    "data9_init12": {
+      "data_seed": 9,
+      "init_seed": 12,
+      "accuracy": 0.982,
+      "macro_f1": 0.981999927999712,
+      "attack_precision": 0.9839357429718876,
+      "attack_recall": 0.98,
+      "best_epoch": 17,
+      "best_val_loss": 0.09547869861125946
+    },
+    "data9_init13": {
+      "data_seed": 9,
+      "init_seed": 13,
+      "accuracy": 0.978,
+      "macro_f1": 0.977999207971487,
+      "attack_precision": 0.9723320158102767,
+      "attack_recall": 0.984,
+      "best_epoch": 25,
+      "best_val_loss": 0.11760697513818741
+    },
+    "data9_init14": {
+      "data_seed": 9,
+      "init_seed": 14,
+      "accuracy": 0.984,
+      "macro_f1": 0.983999743995904,
+      "attack_precision": 0.9879032258064516,
+      "attack_recall": 0.98,
+      "best_epoch": 89,
+      "best_val_loss": 0.07803250849246979
+    },
+    "data9_init15": {
+      "data_seed": 9,
+      "init_seed": 15,
+      "accuracy": 0.984,
+      "macro_f1": 0.9839959029511556,
+      "attack_precision": 1.0,
+      "attack_recall": 0.968,
+      "best_epoch": 18,
+      "best_val_loss": 0.0937197133898735
+    },
+    "data9_init16": {
+      "data_seed": 9,
+      "init_seed": 16,
+      "accuracy": 0.966,
+      "macro_f1": 0.9659933346936,
+      "attack_precision": 0.953307392996109,
+      "attack_recall": 0.98,
+      "best_epoch": 17,
+      "best_val_loss": 0.1478804349899292
+    }
+  },
+  "summary": {
+    "data_seed": {
+      "mean": 9.0,
+      "std": 0.0,
+      "min": 9.0,
+      "max": 9.0,
+      "n": 10
+    },
+    "init_seed": {
+      "mean": 11.5,
+      "std": 3.0276503540974917,
+      "min": 7.0,
+      "max": 16.0,
+      "n": 10
+    },
+    "accuracy": {
+      "mean": 0.9818,
+      "std": 0.0066965994687187705,
+      "min": 0.966,
+      "max": 0.99,
+      "n": 10
+    },
+    "macro_f1": {
+      "mean": 0.9817980404128374,
+      "std": 0.006698150176534738,
+      "min": 0.9659933346936,
+      "max": 0.9899989998999901,
+      "n": 10
+    },
+    "attack_precision": {
+      "mean": 0.9857374415727932,
+      "std": 0.01483973974694298,
+      "min": 0.953307392996109,
+      "max": 1.0,
+      "n": 10
+    },
+    "attack_recall": {
+      "mean": 0.9780000000000001,
+      "std": 0.00659966329107445,
+      "min": 0.964,
+      "max": 0.984,
+      "n": 10
+    },
+    "best_epoch": {
+      "mean": 76.0,
+      "std": 68.39265717571993,
+      "min": 17.0,
+      "max": 196.0,
+      "n": 10
+    },
+    "best_val_loss": {
+      "mean": 0.08836003877222538,
+      "std": 0.029736494368245242,
+      "min": 0.04779975488781929,
+      "max": 0.1478804349899292,
+      "n": 10
+    }
+  },
+  "finished": "2026-10-14T10:41:42+07:00"
+}

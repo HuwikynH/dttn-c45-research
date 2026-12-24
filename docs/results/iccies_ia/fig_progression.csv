@@ -1,0 +1,25 @@
+panel,dataset,model,value
+"(a) edge error, 10% (%)",CICIoT2023,GAT,35.348258965347156
+"(a) edge error, 10% (%)",UNSW-NB15,GAT,17.73346604962866
+"(a) edge error, 10% (%)",CICIoT2023,DGSA-GAT,0.0
+"(a) edge error, 10% (%)",UNSW-NB15,DGSA-GAT,0.0
+"(a) edge error, 10% (%)",CICIoT2023,IA-DGSA-GAT (ours),0.0
+"(a) edge error, 10% (%)",UNSW-NB15,IA-DGSA-GAT (ours),0.01631321370309951
+"(b) JS, feature evasion",CICIoT2023,GAT,0.23301341649609464
+"(b) JS, feature evasion",UNSW-NB15,GAT,0.41770235214394924
+"(b) JS, feature evasion",CICIoT2023,DGSA-GAT,0.17710934475880707
+"(b) JS, feature evasion",UNSW-NB15,DGSA-GAT,0.4964584788967884
+"(b) JS, feature evasion",CICIoT2023,IA-DGSA-GAT (ours),1.4356633219261714e-09
+"(b) JS, feature evasion",UNSW-NB15,IA-DGSA-GAT (ours),2.4265441358766333e-09
+"(c) JS, explanation attack",CICIoT2023,GAT,0.44512338113861355
+"(c) JS, explanation attack",UNSW-NB15,GAT,0.5927070427851152
+"(c) JS, explanation attack",CICIoT2023,DGSA-GAT,0.48277272892781287
+"(c) JS, explanation attack",UNSW-NB15,DGSA-GAT,0.5657288045263759
+"(c) JS, explanation attack",CICIoT2023,IA-DGSA-GAT (ours),1.4377430379333791e-09
+"(c) JS, explanation attack",UNSW-NB15,IA-DGSA-GAT (ours),2.675265997918485e-09
+(d) evasion by expl. attack (%),CICIoT2023,GAT,36.879706068950505
+(d) evasion by expl. attack (%),UNSW-NB15,GAT,44.6933756273393
+(d) evasion by expl. attack (%),CICIoT2023,DGSA-GAT,1.8288584550962155
+(d) evasion by expl. attack (%),UNSW-NB15,DGSA-GAT,35.96311460282829
+(d) evasion by expl. attack (%),CICIoT2023,IA-DGSA-GAT (ours),0.0
+(d) evasion by expl. attack (%),UNSW-NB15,IA-DGSA-GAT (ours),0.0

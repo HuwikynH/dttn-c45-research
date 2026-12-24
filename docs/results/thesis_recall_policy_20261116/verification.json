@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "states_recomputed": 816,
+  "rows_verified": 2532,
+  "max_logit_attention_error": 0.0,
+  "source_features_labels_verified": true,
+  "attack_budgets_and_protected_values_verified": true,
+  "validation_only_selection_verified": true,
+  "actual_cutoff_adaptive_audit_included": true
+}

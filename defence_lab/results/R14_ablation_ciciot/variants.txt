@@ -1,0 +1,5 @@
+dgsa=model:dgsa-gat
+dgsa-inv-nz=model:dgsa-gat,graph:inv,tau:nz
+ia-nz=model:dgsa-gat,graph:inv,att:inv,tau:nz
+ia-nz-skip=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1
+ia-gat-nz-skip=model:gat,graph:inv,att:inv,tau:nz,skip:1

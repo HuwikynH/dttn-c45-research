@@ -1,0 +1,37 @@
+# Thesis T3 (scale-up) — CICIoT2023, all 63 merged CSVs, 500k flows per seed (250k per class) from a deduplicated pool. Graph protocol follows XG-RAID (Aljabri et al., IFIP Networking 2026):
+# kNN k=10, Euclidean distance on min-max scaled features, symmetric edges, 70/15/15 split.
+# Model kind, anchor_min and gate_gamma are set per run by scripts/run_paper.sh (MODELS list).
+dataset:
+  # Pool built once by scripts/build_ciciot_pool.py from all 63 files (45.0M rows, 20.6M unique):
+  # 50,000 unique rows per class, uniform over unique rows, seed 0, sha256 696a5324…3fff.
+  path: data/processed/ciciot2023_pool_250k.csv
+  label_column: Label
+  max_per_class: 100000     # pre-registered OOM fallback: 200k flows = 140k train / 30k validation / 30k test
+  chunk_size: 50000
+  benign_tokens: [benign, normal]
+  scaler: minmax
+  dedup: true              # protocol v2: drop exact duplicate flows (27% of Merged01, almost all attacks) before sampling
+  test_size: 0.15
+  val_size: 0.1765          # 15% of all rows
+graph:
+  neighbors: 10
+  metric: euclidean
+  symmetric: true
+  backend: torch            # chunked GPU kNN, identical neighbours to sklearn (tested)
+model:
+  hidden_channels: 64       # GAT/SA-GAT: 64 x 2 heads = 128 (same width as GraphSAGE/MLP)
+  heads: 2
+  dropout: 0.2
+training:
+  # All-files run (pre-specified in the internal experiment log on 15/10/2026; not publicly registered): same seeds 6-10 and design as protocol v2.
+  seeds: [6, 7, 8]          # each seed: sampling, split and init
+  epochs: 300
+  learning_rate: 0.003     # full-batch: one step per epoch, so higher than XG-RAID's mini-batch 1e-3
+  weight_decay: 0.0001
+  patience: 20
+attack:
+  modes: [cross, cross_near]
+  budgets: [0.05]
+  seeds: [11]
+  global_top_k: 10
+  node_top_k: 3

@@ -1,0 +1,42 @@
+dataset:
+  path: data/raw/Merged01.csv
+  label_column: Label
+  max_per_class: 1000
+  chunk_size: 50000
+  benign_tokens: [benign, normal]
+graph:
+  neighbors: 8
+  metric: cosine
+  symmetric: true
+model:
+  hidden_channels: 32
+  heads: 2
+  dropout: 0.3
+training:
+  # Init sweep: sampling + split fixed by data_seed; seeds below only vary model init.
+  # Pre-registered 14/10/2026 before running: 7-11 (existing) + 12-16 (new); none dropped.
+  data_seed: 9
+  seeds: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  # Raised from the 30-epoch pilot: best epoch was 30/30 with validation loss still falling.
+  epochs: 200
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  patience: 15
+attack:
+  budgets: [0.01, 0.03]
+  seeds: [11, 12, 13]
+  global_top_k: 10
+  node_top_k: 3
+# Pre-registered 14/10/2026 before running (same 10 models, data seed 9, init 7-16).
+feature_attack:
+  # Random valid edits (timing, padding, TTL, header length); graph and labels fixed.
+  epsilons: [0.1, 0.5, 1.0]
+  scopes: [attack, all]        # attack: attacker edits its own flows; all: natural-variation control
+  seeds: [11, 12, 13]
+faithfulness:
+  # Primary outcome: k=1, layer-2 attention ranking, clean graph, all nodes:
+  # margin drop after deleting the top-attention edge minus after deleting a random edge.
+  k: [1, 2, 3]
+  random_repeats: 5
+  conditions: [clean, "edge_add:0.03", "feature_attack:1.0"]
+  seeds: [11, 12, 13]

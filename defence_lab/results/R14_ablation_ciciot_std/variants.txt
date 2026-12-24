@@ -1,0 +1,1 @@
+ia-nz-skip-std=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1

@@ -1,0 +1,43 @@
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.log
+*.tmp
+~$*
+
+# Local datasets and experiment output
+/data/raw/**
+!/data/raw/.gitkeep
+/data/processed/**
+/artifacts/**
+!/artifacts/.gitkeep
+/defence_lab/results/*.flag
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.pcap
+*.pcapng
+
+# Local credentials and endpoints
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+server-url.txt
+server-url.tmp
+
+# Local project material
+/outside/
+/skill/
+/demo_assets/
+/deploy/
+/xai_demo/
+/kali attcker/

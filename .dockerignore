@@ -1,0 +1,15 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+data/raw
+data/processed
+artifacts
+docs
+outside
+tests/
+*.docx
+*.pt
+*.pth
+*.joblib
+*.pkl

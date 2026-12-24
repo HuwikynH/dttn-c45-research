@@ -1,0 +1,5 @@
+mlp=model:mlp
+sage=model:sage
+gat=model:gat
+dgsa=model:dgsa-gat
+ia-nz-skip=model:dgsa-gat,graph:inv,att:inv,tau:nz,skip:1

@@ -1,0 +1,52 @@
+[
+ {
+  "dataset": "ciciot",
+  "feature_set": "ciciot_cons",
+  "seed": 6,
+  "model": "sage (XG-RAID backbone)",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.7854761904761903,
+  "top5_changed_frac": 0.615,
+  "spearman_mean": 0.9954415354325661
+ },
+ {
+  "dataset": "ciciot",
+  "feature_set": "ciciot_cons",
+  "seed": 6,
+  "model": "mlp",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.7885714285714285,
+  "top5_changed_frac": 0.62,
+  "spearman_mean": 0.996458491575238
+ },
+ {
+  "dataset": "ciciot",
+  "feature_set": "ciciot_cons",
+  "seed": 6,
+  "model": "gat",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.7907142857142857,
+  "top5_changed_frac": 0.61,
+  "spearman_mean": 0.9960857343859945
+ },
+ {
+  "dataset": "ciciot",
+  "feature_set": "ciciot_cons",
+  "seed": 6,
+  "model": "dgsa",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.728829365079365,
+  "top5_changed_frac": 0.64,
+  "spearman_mean": 0.9929765083434713
+ },
+ {
+  "dataset": "ciciot",
+  "feature_set": "ciciot_cons",
+  "seed": 6,
+  "model": "ia-nz-skip (final)",
+  "n_nodes": 200,
+  "top5_jaccard_mean": 0.8852380952380952,
+  "top5_changed_frac": 0.33,
+  "spearman_mean": 0.9980786986823804
+ }
+]

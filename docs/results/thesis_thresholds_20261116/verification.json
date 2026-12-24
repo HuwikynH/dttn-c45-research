@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "states_recomputed": 240,
+  "threshold_rows": 960,
+  "max_logit_attention_error": 0.0,
+  "train_quantiles_recomputed": true,
+  "same_attacked_inputs_across_filters": true,
+  "validation_only_selection_verified": true
+}

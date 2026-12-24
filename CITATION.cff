@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you refer to this repository, please cite the accompanying paper."
+title: "C45: Attention Stability in Graph-Based Intrusion Detection"
+type: software
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Hữu Huynh"
+  - family-names: "Lê"
+    given-names: "Thanh Bình"
+preferred-citation:
+  type: conference-paper
+  title: "Attacker-Invariant Neighbour-Attention Explanations for Flow-Based Intrusion Detection"
+  collection-title: "4th IEEE NICE-TEAS ASIA 2026"
+  year: 2026
+  notes: "Paper 1422. Author order follows the reviewed manuscript."
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Duc-Thinh"
+    - family-names: "Phan"
+      given-names: "Thanh-Hy"
+    - family-names: "Nguyen"
+      given-names: "Huu-Huynh"
+    - family-names: "Nguyen"
+      given-names: "Duy-Tan-Phat"
+    - family-names: "Nguyen Nguyen-Thi-Bich"
+    - family-names: "Nguyen"
+      given-names: "Trung-Hieu"

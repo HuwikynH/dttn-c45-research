@@ -1,0 +1,2 @@
+dgsa=model:dgsa-gat
+ia-dgsa-nz=model:dgsa-gat,graph:inv,att:inv,tau:nz

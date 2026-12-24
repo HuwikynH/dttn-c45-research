@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "recall_5",
+    "model": "ia-at",
+    "defense": "q99",
+    "threshold": 0.19,
+    "validation_min_recall": 0.9466666666666667,
+    "validation_max_fpr": 0.0492676431424767,
+    "test_min_recall": 0.9391480730223124,
+    "test_max_fpr": 0.056,
+    "comparisons_over_reference_fpr": 26,
+    "comparisons": 64
+  },
+  {
+    "mode": "recall_10",
+    "model": "ia-at",
+    "defense": "q99",
+    "threshold": 0.16,
+    "validation_min_recall": 0.9493333333333334,
+    "validation_max_fpr": 0.08255659121171771,
+    "test_min_recall": 0.9411764705882353,
+    "test_max_fpr": 0.09861932938856016,
+    "comparisons_over_reference_fpr": 0,
+    "comparisons": 64
+  },
+  {
+    "mode": "recall_all",
+    "model": "ia",
+    "defense": "q99",
+    "threshold": 5.623413251903491e-06,
+    "validation_min_recall": 1.0,
+    "validation_max_fpr": 1.0,
+    "test_min_recall": 0.9946666666666667,
+    "test_max_fpr": 1.0,
+    "comparisons_over_reference_fpr": 0,
+    "comparisons": 64
+  }
+]

@@ -1,0 +1,2 @@
+dgsa=model:dgsa-gat
+ia-dgsa=model:dgsa-gat,graph:inv,att:inv
